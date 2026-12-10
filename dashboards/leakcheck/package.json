@@ -1,0 +1,15 @@
+{
+  "name": "leakcheck-dashboard",
+  "version": "1.0.0",
+  "description": "Local dashboard for the LeakCheck Pro API v2",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.9"
+  }
+}

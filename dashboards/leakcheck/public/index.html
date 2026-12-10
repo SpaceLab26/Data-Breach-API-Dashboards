@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LeakCheck Dashboard</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>LeakCheck Dashboard</h1>
+    <span id="keyStatus" class="pill">Checking API key…</span>
+  </header>
+
+  <main>
+    <section class="card" id="inputCard">
+      <h2>Query</h2>
+
+      <div class="row">
+        <span class="label">Search type</span>
+        <div class="toggle" role="radiogroup" aria-label="Search type">
+          <input type="radio" name="type" id="t-email" value="email" checked><label for="t-email">Email</label>
+          <input type="radio" name="type" id="t-username" value="username"><label for="t-username">Username</label>
+          <input type="radio" name="type" id="t-phone" value="phone"><label for="t-phone">Phone number</label>
+        </div>
+      </div>
+
+      <label for="entries" class="label">Entries <span class="hint">(one per line; paste many for a bulk run)</span></label>
+      <textarea id="entries" rows="9" spellcheck="false" placeholder="name@example.com&#10;other@example.com"></textarea>
+
+      <div class="row between">
+        <div class="row tight">
+          <label class="file-btn">Load .txt / .csv<input type="file" id="fileInput" accept=".txt,.csv,text/plain,text/csv" hidden></label>
+          <span id="lineCount" class="hint">0 entries</span>
+        </div>
+        <div class="row tight">
+          <label class="hint" for="delay">Delay between requests (ms)</label>
+          <input type="number" id="delay" min="350" step="50" value="400">
+        </div>
+      </div>
+
+      <div class="row between">
+        <label class="check"><input type="checkbox" id="maskPw" checked> Mask passwords (screen &amp; exports)</label>
+        <div class="row tight">
+          <button id="clearBtn" class="ghost">Clear</button>
+          <button id="stopBtn" class="ghost" disabled>Stop</button>
+          <button id="submitBtn" class="primary">Submit</button>
+        </div>
+      </div>
+
+      <div class="progress" hidden id="progressWrap">
+        <div class="bar"><div id="progressBar"></div></div>
+        <span id="progressText" class="hint"></span>
+      </div>
+    </section>
+
+    <section class="card" id="resultsCard">
+      <div class="row between">
+        <h2>Response</h2>
+        <div class="row tight">
+          <input type="search" id="filter" placeholder="Filter results…">
+          <button id="csvBtn" class="ghost" disabled>Export CSV</button>
+          <button id="pdfBtn" class="ghost" disabled>Export PDF</button>
+        </div>
+      </div>
+
+      <div class="stats" id="stats"></div>
+
+      <div class="tabs">
+        <button class="tab active" data-view="table">Table</button>
+        <button class="tab" data-view="raw">Raw JSON</button>
+      </div>
+
+      <div id="tableView" class="table-wrap">
+        <table id="resultsTable">
+          <thead>
+            <tr>
+              <th>Query</th><th>Type</th><th>Status</th><th>Source</th><th>Breach date</th>
+              <th>Email</th><th>Username</th><th>Password</th><th>Other fields</th>
+            </tr>
+          </thead>
+          <tbody><tr class="empty"><td colspan="9">No results yet. Enter queries and press Submit.</td></tr></tbody>
+        </table>
+      </div>
+      <pre id="rawView" hidden></pre>
+    </section>
+  </main>
+
+  <script src="/vendor/jspdf.js"></script>
+  <script src="/vendor/autotable.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
