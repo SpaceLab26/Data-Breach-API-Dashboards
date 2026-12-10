@@ -7,7 +7,7 @@
     "start": "node server.js"
   },
   "author": "",
-  "license": "ISC",
+  "license": "GPL-3.0-or-later",
   "dependencies": {
     "jspdf": "^4.2.1",
     "jspdf-autotable": "^5.0.9"

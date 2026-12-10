@@ -15,3 +15,7 @@ Local web dashboards for data-breach lookup APIs. Each dashboard lives in its ow
 ## Use responsibly
 
 Look up only accounts you own or are authorized to check, and follow each service's terms of use.
+
+## License
+
+Licensed under the GNU General Public License v3.0 or later. See [LICENSE](LICENSE).

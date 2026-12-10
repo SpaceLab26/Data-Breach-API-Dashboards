@@ -26,3 +26,7 @@ The API key stays in `.env` on the server and is never sent to the browser. The 
 - **Exports:** CSV (UTF-8, opens in Excel, with formula-injection protection) and a landscape PDF report. Both exports follow the current filter and the *Mask passwords* setting.
 
 Shortcut: Ctrl/Cmd+Enter in the entry box submits.
+
+## License
+
+GPL-3.0-or-later. See the [LICENSE](../../LICENSE) at the root of this repository.
