@@ -5,6 +5,7 @@ Local web dashboards for data-breach lookup APIs. Each dashboard lives in its ow
 | Dashboard | Service | Lookups | Folder |
 |---|---|---|---|
 | LeakCheck | [leakcheck.io](https://leakcheck.io) Pro API v2 | Email, username, phone | [`dashboards/leakcheck`](dashboards/leakcheck) |
+| Logoutify | [logoutify.com](https://logoutify.com) API (formerly BreachDirectory) | Email, username, IP, expanded breaches, disposable email | [`dashboards/logoutify`](dashboards/logoutify) |
 
 ## Adding a dashboard
 

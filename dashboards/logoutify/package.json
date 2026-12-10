@@ -1,0 +1,15 @@
+{
+  "name": "logoutify-dashboard",
+  "version": "1.0.0",
+  "description": "Local dashboard for the Logoutify API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "GPL-3.0-or-later",
+  "dependencies": {
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.9"
+  }
+}
